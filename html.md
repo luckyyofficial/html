@@ -8,7 +8,7 @@ HTML (**HyperText Markup Language**) is the standard markup language used to cre
 - Works hand-in-hand with **CSS** (for styling) and **JavaScript** (for interactivity). 
 - HTML is **not a programming language** — it's a **markup language**. 
  
-### 📘 Example: 
+### 📘 Example:   
 ```html 
-<h1>This is a Heading</h1> 
-<p>This is a paragraph of text.</p> 
+<h1>This is a Heading</h1>   
+<p>This is a paragraph of text.</p>   
